@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointments - HealthTrack</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>HealthTrack</h1>
+        <p class="slogan">Wellness Dashboard</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Overview</a></li>
+          <li class="active"><a href="appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+          <li><a href="prescriptions.html"><i class="fas fa-pills"></i> Prescriptions</a></li>
+          <li><a href="reports.html"><i class="fas fa-file-medical"></i> Reports</a></li>
+          <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Header -->
+      <header class="header">
+        <div class="search-area">
+          <input type="text" placeholder="Search...">
+        </div>
+        <div class="header-actions">
+          <button class="notif">
+            <i class="fas fa-bell"></i>
+            <span class="badge">3</span>
+          </button>
+          <div class="profile">
+            <img src="images/john.jpg" alt="Patient avatar" class="profile-img">
+            <div>
+              <strong>John Doe</strong>
+              <small>Patient ID: HT-00123</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Title -->
+      <h2 class="page-title">Appointments</h2>
+
+      <!-- Appointments Table -->
+      <section class="card">
+        <h3>Upcoming & Past Appointments</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Doctor</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-09-10</td>
+              <td>10:30 AM</td>
+              <td>Dr. Sarah Lee</td>
+              <td>Cardiology</td>
+              <td><span class="pill upcoming">Upcoming</span></td>
+            </tr>
+            <tr>
+              <td>2025-08-20</td>
+              <td>2:00 PM</td>
+              <td>Dr. Raj Kumar</td>
+              <td>Orthopedics</td>
+              <td><span class="pill past">Completed</span></td>
+            </tr>
+            <tr>
+              <td>2025-08-05</td>
+              <td>11:00 AM</td>
+              <td>Dr. Emily Chen</td>
+              <td>Dermatology</td>
+              <td><span class="pill past">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

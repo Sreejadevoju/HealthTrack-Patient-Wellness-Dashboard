@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prescriptions - HealthTrack</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>HealthTrack</h1>
+        <p class="slogan">Wellness Dashboard</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Overview</a></li>
+          <li><a href="appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+          <li class="active"><a href="prescriptions.html"><i class="fas fa-pills"></i> Prescriptions</a></li>
+          <li><a href="reports.html"><i class="fas fa-file-medical"></i> Reports</a></li>
+          <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Header -->
+      <header class="header">
+        <div class="search-area">
+          <input type="text" placeholder="Search...">
+        </div>
+        <div class="header-actions">
+          <button class="notif"><i class="fas fa-bell"></i><span class="badge">3</span></button>
+          <div class="profile">
+            <img src="images/john.jpg" alt="Patient avatar" class="profile-img">
+            <div>
+              <strong>John Doe</strong>
+              <small>Patient ID: HT-00123</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Title -->
+      <h2 class="page-title">Prescriptions</h2>
+
+      <!-- Prescription List -->
+      <section class="card">
+        <h3>Active Prescriptions</h3>
+        <ul class="rx-list">
+          <li>
+            <div><strong>Atorvastatin 10mg</strong><br><span class="meta">Prescribed by Dr. Sarah Lee — 30 days</span></div>
+            <span>1 tab daily</span>
+          </li>
+          <li>
+            <div><strong>Metformin 500mg</strong><br><span class="meta">Prescribed by Dr. Raj Kumar — 60 days</span></div>
+            <span>2 tabs daily</span>
+          </li>
+          <li>
+            <div><strong>Omeprazole 20mg</strong><br><span class="meta">Prescribed by Dr. Emily Chen — 14 days</span></div>
+            <span>1 tab before meals</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
